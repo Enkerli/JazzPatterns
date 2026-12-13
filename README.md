@@ -6,7 +6,7 @@
 **This dataset is complete and kept as it is.** Nothing more is planned for it.
 
 - **What it tried:** turning the most common melodic patterns in jazz solos (from the Dig That Lick project) into MIDI files you can practise with, each note carrying velocity and breath control (CC2).
-- **What it led to:** treating breath as the main way to shape a note's loudness, which became central to the [Music Suite](https://github.com/Enkerli/music-suite): the breath-first [Vane](https://github.com/Enkerli/Vane) synth, the [Flue](https://github.com/Enkerli/Flue) breath router, and the wind sounds in the [mvane yard](https://github.com/Enkerli/mvane-yard) firmware.
+- **What it led to:** treating breath as the main way to shape a note's loudness, which became central to the [MTILT Suite](https://github.com/Enkerli/mtilt-suite): the breath-first [Vane](https://github.com/Enkerli/Vane) synth, the [Flue](https://github.com/Enkerli/Flue) breath router, and the wind sounds in the [mvane yard](https://github.com/Enkerli/mvane-yard) firmware.
 - **Why it's parked:** the data did its job. The ODbL licence below still applies.
 
 
