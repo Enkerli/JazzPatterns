@@ -1,6 +1,17 @@
 # JazzPatterns
 > Converting melodic patterns into performance
 
+## Status: finished (December 2026)
+
+**This dataset is complete and kept as it is.** Nothing more is planned for it.
+
+- **What it tried:** turning the most common melodic patterns in jazz solos (from the Dig That Lick project) into MIDI files you can practise with, each note carrying velocity and breath control (CC2).
+- **What it led to:** treating breath as the main way to shape a note's loudness, which became central to the [Music Suite](https://github.com/Enkerli/music-suite): the breath-first [Vane](https://github.com/Enkerli/Vane) synth, the [Flue](https://github.com/Enkerli/Flue) breath router, and the wind sounds in the [mvane yard](https://github.com/Enkerli/mvane-yard) firmware.
+- **Why it's parked:** the data did its job. The ODbL licence below still applies.
+
+
+---
+
 The original list of melodic patterns comes from [A Pattern History of Jazz](https://jazzomat.hfm-weimar.de/pattern_history/) from the [Dig That Lick project](http://dig-that-lick.eecs.qmul.ac.uk) within the [Jazzomat Research Project](https://jazzomat.hfm-weimar.de). The [data used](https://jazzomat.hfm-weimar.de/download/download.html) is available under the [Open Database License (ODbL) v1.0](https://opendatacommons.org/licenses/odbl/1.0/) from [Open Data Commons](https://opendatacommons.org).
 
 The list of patterns is available in a CSV file with:
